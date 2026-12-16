@@ -77,6 +77,8 @@ return [
     | request. You may change the middleware listed below as required.
     |
     */
+    //verification des access de l'utilisateur et gerer ces gere ces acces a l'application
+    //un mode pour securiser le controller
 
     'middleware' => [
         'authenticate_session' => AuthenticateSession::class,

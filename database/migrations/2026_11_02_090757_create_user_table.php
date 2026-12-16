@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string("phone_user", 50)->unique();
             $table->enum("sexe_user", ["M","F"])->default("M");
             $table->string("login_user", 50)->unique();
-            $table->string("password_user", 50)->unique();
+            $table->string("password_user", 255);
             $table->enum("status_user", ["ACTIF", "SUSPENDU"])->default("ACTIF");
             $table->timestamps();
         });
